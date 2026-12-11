@@ -8,6 +8,12 @@ Free note-taking app that stores notes as local Markdown files, with links betwe
 
 **Tags:** 🌏 International · Free · Tool
 
+### [Joplin](https://joplinapp.org/)
+
+Free, open-source note-taking app. A simpler alternative to Obsidian, with built-in sync options.
+
+**Tags:** 🌏 International · Free · Tool
+
 ### [Anki](https://apps.ankiweb.net/)
 
 Free, open-source spaced-repetition flashcard app for desktop and Android. The iOS app is paid.

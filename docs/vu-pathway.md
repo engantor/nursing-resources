@@ -50,6 +50,12 @@ The physical, communication and behavioural abilities expected of student ENs on
 
 **Tags:** 🇦🇺 Australian · Free · VU · Diploma (EN)
 
+### [Practical and placement demands checklist (PDF)](https://content.vu.edu.au/sites/default/files/documents/2024-02/hlt54121-practical-and-placement-demands.pdf)
+
+VU's checklist of the practical and placement demands for the Diploma, to read alongside the inherent requirements.
+
+**Tags:** 🇦🇺 Australian · Free · VU · Diploma (EN)
+
 ### [HLT54121 Diploma of Nursing on training.gov.au](https://training.gov.au/training/details/HLT54121/qualdetails)
 
 The national register entry for the qualification. Each unit of competency (e.g. HLTENN040) has a public description of what you'll be assessed on.
