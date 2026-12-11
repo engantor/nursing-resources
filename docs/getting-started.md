@@ -10,7 +10,7 @@ VU says the mandatory placement documents can take **up to 5 months** and cost r
 
 ### [Free TAFE](https://www.vic.gov.au/free-tafe)
 
-Victorian Government program. The VU Diploma of Nursing is on the list, so eligible students pay no tuition (materials and amenities fees still apply).
+Victorian Government program. The VU Diploma of Nursing is on the list, so eligible students pay no tuition. Materials and amenities fees still apply, and so does the cost of the fob watch, stethoscope and penlight VU provides.
 
 **Tags:** 🇦🇺 Australian · Free · Government · Diploma (EN)
 
@@ -76,6 +76,10 @@ Where VU tells nursing students to buy the prescribed placement uniform.
 
 **Tags:** 🇦🇺 Australian · Paid · VU
 
+::: tip Don't buy these separately (Diploma)
+VU provides a **fob watch, stethoscope and penlight** to Diploma students. You pay for them yourself: Free TAFE covers tuition only, not these items. Wait for VU's details before buying your own.
+:::
+
 ::: info Needs contributions
-Fob watch, shoes, stethoscope, penlight, notebook: what's been worth it? Add an entry. Link to the product or a review, not an affiliate link.
+Placement shoes, a pocket notebook, bags, anything else that's been worth it? Add an entry. Link to the product or a review, not an affiliate link.
 :::
